@@ -33,7 +33,7 @@ Su nombre combina *Terminal OS* con **termos**, las botellas térmicas populares
 
 3. Inicia el entorno:
    ```bash
-   python "TERM-OS v.0.1.0.py"
+   python "TERM-OS  v.0.1.0.py"
    ```
 
 ---
@@ -67,7 +67,7 @@ It blends *Terminal OS* with **termos**, the Chilean 🇨🇱 word for insulated
 
 3. Launch the script:
    ```bash
-   python "TERM-OS v.0.1.0.py"
+   python "TERM-OS  v.0.1.0.py"
    ```
 
 ---
